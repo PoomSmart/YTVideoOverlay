@@ -1,0 +1,11 @@
+"VIDEO_OVERLAY" = "Superposition vidéo";
+"TOP" = "En haut";
+"TOP_DESC" = "En haut à droite, là où se trouvent la lecture automatique, les sous-titres, Cast et le menu ⋮.";
+"BOTTOM" = "En bas";
+"BOTTOM_DESC" = "En bas à droite, là où se trouve le bouton plein écran.";
+"ORDER" = "Ordre";
+"ORDER_NONE" = "Non défini";
+
+"GLOBAL_SETTINGS" = "Paramètres communs";
+"ENABLE_FROSTED_GLASS_BOTTOM" = "Fond flouté en bas";
+"ENABLE_FROSTED_GLASS_BOTTOM_DESC" = "Ajoute un fond flouté derrière les boutons du bas.";
