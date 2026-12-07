@@ -363,7 +363,7 @@ static void initializeBottomOverlay(YTInlinePlayerBarContainerView *view) {
 - (void)layoutSubviews {
     %orig;
     CGFloat multiFeedWidth = [self respondsToSelector:@selector(multiFeedElementView)] ? [self multiFeedElementView].frame.size.width : 0;
-    YTQTMButton *enter = [self enterFullscreenButton];
+    YTQTMButton *enter = [self respondsToSelector:@selector(enterFullscreenButton)] ? [self enterFullscreenButton] : nil;
     CGFloat cornerRadius = enter.layer.cornerRadius;
     CGFloat fullscreenButtonWidth = 0;
     CGFloat fullscreenImageWidth = 0;
@@ -375,7 +375,7 @@ static void initializeBottomOverlay(YTInlinePlayerBarContainerView *view) {
         fullscreenButtonWidth = frame.size.width;
         fullscreenImageWidth = enter.currentImage.size.width;
     } else {
-        YTQTMButton *exit = [self exitFullscreenButton];
+        YTQTMButton *exit = [self respondsToSelector:@selector(exitFullscreenButton)] ? [self exitFullscreenButton] : nil;
         if ([exit yt_isVisible]) {
             cornerRadius = exit.layer.cornerRadius;
             frame = exit.frame;
